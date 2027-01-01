@@ -140,7 +140,7 @@ This project was developed as part of my Data Analyst learning and professional 
 
 Supporting credentials included in this repository:
 - **BNSP Data Analyst Competency Certification**
-- **DQLab Data Analyst Program**
+- **DQLab Data Analyst Bootcamp Program**
 
 The certifications are included as supporting evidence, while this repository focuses primarily on the underlying analytical work and project artifacts.
 
@@ -161,7 +161,6 @@ Potential extensions of the project include:
 - Predictive credit risk modeling.
 - Probability-of-default estimation.
 - Machine learning-based borrower risk classification.
-- Portfolio stress testing.
 - Construction-sector-specific financing datasets.
 - Automated ETL pipelines.
 - Deployment of an interactive analytics application.
